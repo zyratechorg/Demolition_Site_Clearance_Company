@@ -28,7 +28,7 @@ const syncBrandAlignment = () => {
     });
 
     document.querySelectorAll('#rtl-toggle, .rtl-toggle').forEach(el => {
-        el.innerHTML = '<i class="fas fa-language text-base"></i>';
+        el.innerHTML = '<i class="fas fa-right-left text-base"></i>';
     });
 
     syncBrandAlignment();
@@ -61,7 +61,7 @@ window.toggleRTL = function toggleRTL() {
     }
 
     document.querySelectorAll('#rtl-toggle, .rtl-toggle').forEach(el => {
-        el.innerHTML = '<i class="fas fa-language text-base"></i>';
+        el.innerHTML = '<i class="fas fa-right-left text-base"></i>';
     });
 
     syncBrandAlignment();
@@ -179,12 +179,12 @@ if (!mobileMenu) {
         <a href="contact.html" class="hover:text-caramel transition-colors">Contact</a>
         <div class="mt-4 flex items-center gap-3">
             <button type="button" class="rtl-toggle w-10 h-10 inline-flex items-center justify-center rounded-full border border-caramel bg-white/90 text-sm font-semibold text-caramel shadow-sm transition-all hover:bg-caramel hover:text-white" onclick="toggleRTL()" aria-label="Toggle RTL/LTR">
-                <i class="fas fa-language text-base"></i>
+                <i class="fas fa-right-left text-base"></i>
             </button>
             <button type="button" class="theme-toggle w-10 h-10 inline-flex items-center justify-center rounded-full border border-caramel bg-white/90 text-sm font-semibold text-caramel shadow-sm transition-all hover:bg-caramel hover:text-white" onclick="toggleTheme()" aria-label="Toggle Theme">
                 <i class="fas fa-moon text-base"></i>
             </button>
-            <a href="login.html" class="inline-flex items-center justify-center rounded-full bg-caramel px-5 py-2 text-sm font-semibold text-white shadow-md transition-all hover:bg-caramel/90">Login</a>
+            <a href="login.html" class="inline-flex items-center justify-center rounded-full bg-caramel px-5 h-10 text-sm font-semibold text-white shadow-md transition-all hover:bg-caramel/90">Login</a>
         </div>
     `;
     document.body.appendChild(mobileMenu);
